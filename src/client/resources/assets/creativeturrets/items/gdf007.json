@@ -1,0 +1,9 @@
+{
+  "model": {
+    "type": "minecraft:composite",
+    "models": [
+      { "type": "minecraft:model", "model": "creativeturrets:block/gdf007_base" },
+      { "type": "minecraft:model", "model": "creativeturrets:block/gdf007_body" }
+    ]
+  }
+}

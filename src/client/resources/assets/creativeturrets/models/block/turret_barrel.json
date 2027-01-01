@@ -1,0 +1,68 @@
+{
+  "parent": "creativeturrets:block/turret",
+  "elements": [
+    {
+      "from": [4.25, 8, 6], "to": [11.75, 14, 10.5],
+      "faces": {
+        "down": { "texture": "#steel" },
+        "up": { "texture": "#armor" },
+        "north": { "texture": "#steel" },
+        "south": { "texture": "#steel" },
+        "west": { "texture": "#steel" },
+        "east": { "texture": "#steel" }
+      }
+    },
+    {
+      "from": [5, 11, 10.5], "to": [8, 12, 10.75],
+      "faces": {
+        "down": { "texture": "#red" },
+        "up": { "texture": "#red" },
+        "south": { "texture": "#red" },
+        "west": { "texture": "#red" }
+      }
+    },
+    {
+      "from": [8, 11, 10.5], "to": [11, 12, 10.75],
+      "faces": {
+        "down": { "texture": "#bore" },
+        "up": { "texture": "#bore" },
+        "south": { "texture": "#bore" },
+        "east": { "texture": "#bore" }
+      }
+    },
+    {
+      "from": [6, 9, 2], "to": [10, 13, 6],
+      "faces": {
+        "down": { "texture": "#steel" },
+        "up": { "texture": "#steel" },
+        "west": { "texture": "#steel" },
+        "east": { "texture": "#steel" }
+      }
+    },
+    {
+      "from": [6, 9, 1], "to": [10, 13, 2],
+      "faces": {
+        "down": { "texture": "#copper" },
+        "up": { "texture": "#copper" },
+        "west": { "texture": "#copper" },
+        "east": { "texture": "#copper" }
+      }
+    },
+    {
+      "from": [6, 9, 0.125], "to": [10, 13, 1],
+      "faces": {
+        "down": { "texture": "#steel" },
+        "up": { "texture": "#steel" },
+        "north": { "texture": "#steel" },
+        "west": { "texture": "#steel" },
+        "east": { "texture": "#steel" }
+      }
+    },
+    {
+      "from": [7, 10, 0], "to": [9, 12, 0.125],
+      "faces": {
+        "north": { "texture": "#bore" }
+      }
+    }
+  ]
+}

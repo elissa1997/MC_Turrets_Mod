@@ -1,0 +1,15 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "#olive",
+    "gunmetal": "minecraft:block/netherite_block",
+    "olive": "minecraft:block/gray_concrete",
+    "accent": "minecraft:block/iron_block",
+    "coil": "minecraft:block/copper_block",
+    "bore": "minecraft:block/black_concrete",
+    "brass": "minecraft:block/gold_block",
+    "seat": "minecraft:block/black_terracotta",
+    "sight": "minecraft:block/cyan_stained_glass",
+    "flash": "minecraft:block/glowstone"
+  }
+}

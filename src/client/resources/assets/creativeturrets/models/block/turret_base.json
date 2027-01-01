@@ -1,0 +1,36 @@
+{
+  "parent": "creativeturrets:block/turret",
+  "elements": [
+    {
+      "from": [1, 0, 1], "to": [15, 2, 15],
+      "faces": {
+        "down": { "texture": "#steel", "cullface": "down" },
+        "up": { "texture": "#steel" },
+        "north": { "texture": "#steel" },
+        "south": { "texture": "#steel" },
+        "west": { "texture": "#steel" },
+        "east": { "texture": "#steel" }
+      }
+    },
+    {
+      "from": [1, 2, 1], "to": [15, 3, 15],
+      "faces": {
+        "up": { "texture": "#armor" },
+        "north": { "texture": "#armor" },
+        "south": { "texture": "#armor" },
+        "west": { "texture": "#armor" },
+        "east": { "texture": "#armor" }
+      }
+    },
+    {
+      "from": [4, 3, 4], "to": [12, 4, 12],
+      "faces": {
+        "north": { "texture": "#copper" },
+        "south": { "texture": "#copper" },
+        "west": { "texture": "#copper" },
+        "east": { "texture": "#copper" },
+        "up": { "texture": "#copper" }
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "model": {
+    "type": "minecraft:composite",
+    "models": [
+      { "type": "minecraft:model", "model": "creativeturrets:block/turret_base" },
+      { "type": "minecraft:model", "model": "creativeturrets:block/turret_body" },
+      { "type": "minecraft:model", "model": "creativeturrets:block/turret_barrel" }
+    ]
+  }
+}

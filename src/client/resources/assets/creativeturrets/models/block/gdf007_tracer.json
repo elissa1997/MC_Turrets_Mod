@@ -1,0 +1,44 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "#tip",
+    "jacket": "minecraft:block/orange_concrete",
+    "tip": "minecraft:block/yellow_concrete",
+    "core": "minecraft:block/white_concrete"
+  },
+  "elements": [
+    {
+      "from": [7.25, 7.25, 4], "to": [8.75, 8.75, 16],
+      "shade": false,
+      "faces": {
+        "up":    { "uv": [0, 0, 16, 16], "texture": "#jacket" },
+        "down":  { "uv": [0, 0, 16, 16], "texture": "#jacket" },
+        "west":  { "uv": [0, 0, 16, 16], "texture": "#jacket" },
+        "east":  { "uv": [0, 0, 16, 16], "texture": "#jacket" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#jacket" }
+      }
+    },
+    {
+      "from": [7.0, 7.0, 0.8], "to": [9.0, 9.0, 4.0],
+      "shade": false,
+      "faces": {
+        "up":    { "uv": [0, 0, 16, 16], "texture": "#tip" },
+        "down":  { "uv": [0, 0, 16, 16], "texture": "#tip" },
+        "west":  { "uv": [0, 0, 16, 16], "texture": "#tip" },
+        "east":  { "uv": [0, 0, 16, 16], "texture": "#tip" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#tip" }
+      }
+    },
+    {
+      "from": [7.2, 7.2, 0], "to": [8.8, 8.8, 0.8],
+      "shade": false,
+      "faces": {
+        "up":    { "uv": [0, 0, 16, 16], "texture": "#core" },
+        "down":  { "uv": [0, 0, 16, 16], "texture": "#core" },
+        "west":  { "uv": [0, 0, 16, 16], "texture": "#core" },
+        "east":  { "uv": [0, 0, 16, 16], "texture": "#core" },
+        "north": { "uv": [0, 0, 16, 16], "texture": "#core" }
+      }
+    }
+  ]
+}

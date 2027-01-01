@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "#steel",
+    "steel": "minecraft:block/netherite_block",
+    "armor": "minecraft:block/iron_block",
+    "copper": "minecraft:block/copper_block",
+    "bore": "minecraft:block/black_concrete",
+    "red": "minecraft:block/redstone_block"
+  }
+}

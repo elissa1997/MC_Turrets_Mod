@@ -1,0 +1,34 @@
+// 仅在显式传入 -I 时将测试模组加入开发客户端，不改生产源码集。
+gradle.projectsEvaluated {
+    def p = gradle.rootProject
+    def tests = p.file('tests/p2')
+    def output = p.layout.buildDirectory.dir('p2')
+    def classes = p.tasks.register('compileTurretTest', JavaCompile) {
+        dependsOn p.tasks.clientClasses
+        source p.fileTree(tests) { include '*.java' }
+        classpath = p.sourceSets.client.compileClasspath + p.sourceSets.client.output
+        destinationDirectory.set(output.map { it.dir('classes') })
+        options.encoding = 'UTF-8'
+    }
+    def checkJar = p.tasks.register('turretTestJar', Jar) {
+        from classes
+        from new File(tests, 'fabric.mod.json')
+        archiveFileName = 'turret-test.jar'
+        destinationDirectory.set(output)
+    }
+    p.tasks.runClient {
+        dependsOn checkJar
+        def mods = [new File(output.get().asFile, 'turret-test.jar')]
+        if (p.hasProperty('verifyJar')) {
+            // P7 只从发布包加载本模组，防止开发目录掩盖缺失资源或类。
+            dependsOn p.tasks.jar
+            def artifact = p.tasks.jar.archiveFile.get().asFile
+            def original = p.files(getClasspath().from.toList())
+            setClasspath(original - p.sourceSets.main.output - p.sourceSets.client.output)
+            p.loom.runs.client.runDirectory.set(p.file('run/p7'))
+            mods.add(artifact)
+            jvmArgs "-Dcreativeturrets.testJar=${artifact.absolutePath}"
+        }
+        jvmArgs '-Dfabric.client.gametest=true', "-Dfabric.addMods=${mods.join(File.pathSeparator)}"
+    }
+}

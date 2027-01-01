@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "mount=up":    { "model": "creativeturrets:block/gdf007_base" },
+    "mount=down":  { "model": "creativeturrets:block/gdf007_base", "x": 180 },
+    "mount=north": { "model": "creativeturrets:block/gdf007_base", "x": 90 },
+    "mount=south": { "model": "creativeturrets:block/gdf007_base", "x": 90, "y": 180 },
+    "mount=east":  { "model": "creativeturrets:block/gdf007_base", "x": 90, "y": 90 },
+    "mount=west":  { "model": "creativeturrets:block/gdf007_base", "x": 90, "y": 270 }
+  }
+}

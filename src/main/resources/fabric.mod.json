@@ -1,0 +1,33 @@
+{
+	"schemaVersion": 1,
+	"id": "creativeturrets",
+	"version": "${version}",
+	"name": "creativeTurrets",
+	"description": "Configurable Creative mode turrets with machine gun, cannon, rocket, laser and flamethrower attacks.",
+	"license": "CC0-1.0",
+	"icon": "assets/creativeturrets/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"site.makedream.creativeturrets.CreativeTurrets"
+		],
+		"client": [
+			"site.makedream.creativeturrets.client.CreativeTurretsClient"
+		],
+		"fabric-datagen": [
+			"site.makedream.creativeturrets.client.CreativeTurretsDataGenerator"
+		]
+	},
+	"mixins": [
+		{
+			"config": "creativeturrets.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.0",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
